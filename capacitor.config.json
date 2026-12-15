@@ -1,0 +1,15 @@
+{
+  "appId": "com.earnpro.mkmodz",
+  "appName": "EARN PRO",
+  "webDir": "dist/www",
+  "backgroundColor": "#0a0a0f",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false,
+    "backgroundColor": "#0a0a0f"
+  }
+}
