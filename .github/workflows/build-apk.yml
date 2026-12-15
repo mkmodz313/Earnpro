@@ -23,7 +23,6 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - uses: android-actions/setup-android@v3
 
       - name: Install dependencies
         run: npm install --no-audit --no-fund
@@ -49,7 +48,7 @@ jobs:
 
       - name: Build release APK
         working-directory: android
-        run: ./gradlew assembleRelease --no-daemon
+        run: (yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true) && ./gradlew assembleRelease --no-daemon
 
       - name: Verify no readable code is inside the APK
         run: |
